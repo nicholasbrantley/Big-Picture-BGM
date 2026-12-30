@@ -1,0 +1,27 @@
+[project]
+name = "big-picture-bgm"
+version = "0.1.0"
+description = "A small utility to add background music to Steam Big Picture Mode menus."
+readme = "README.md"
+authors = [
+    { name = "Nicholas Brantley" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "mutagen>=1.48.1",
+    "pillow>=13.0.0",
+    "pygame-ce>=2.5.9",
+    "pystray>=0.19.5",
+]
+
+[project.scripts]
+big-picture-bgm = "big_picture_bgm.app:run"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]

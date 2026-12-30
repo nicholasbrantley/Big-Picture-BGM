@@ -1,0 +1,14 @@
+{
+    "music_folder": "music",
+    "window_title": "Steam Big Picture Mode",
+    "volume": 0.4,
+    "resume_delay_ms": 1500,
+    "fade_duration_ms": 500,
+    "crossfade_duration_ms": 3000,
+    "overlay": true,
+    "overlay_show_duration_ms": 0,
+    "overlay_margin_bottom": 0.0,
+    "overlay_height": 5.28,
+    "overlay_vertical_offset": 0.0,
+    "overlay_sync_scale": true
+}
