@@ -6,18 +6,21 @@
 
 ![GitHub Release](https://img.shields.io/github/v/release/nicholasbrantley/big-picture-bgm) ![GitHub Issues](https://img.shields.io/github/issues/nicholasbrantley/big-picture-bgm) ![GitHub Issues](https://img.shields.io/github/issues-closed/nicholasbrantley/big-picture-bgm) ![GitHub License](https://img.shields.io/github/license/nicholasbrantley/big-picture-bgm) ![GitHub Repo stars](https://img.shields.io/github/stars/nicholasbrantley/big-picture-bgm) 
 
-
 A small utility to add background music to Steam Big Picture Mode menus.
-</div>
 
-<!-- Call to star the repository -->
+<figure>
+<img src="assets/overlay.png" alt="Big Picture BGM Screenshot">
+<figcaption><em>Screenshot showing the overlay in Steam Big Picture Mode.</em></figcaption>
+</figure>
+
+</div>
 
 ## Features
 
 - **Menu music**: Play background music in Steam Big Picture Mode. 📻
 - **Autopause and autoresume**: Playback pauses when a game starts or when Big Picture Mode is not the active window, and resumes when returning to the menu. ⏯️
 - **Shuffle**: Playlist shuffles automatically. 🔀
-- **File support**: Plays .mp3, .wav, .flac, and .ogg files. 📂
+- **File support**: Plays `.mp3`, `.wav`, `.flac`, and `.ogg` files. 📂
 - **System tray**: Quickly skip, mute, rescan music, or reload settings from the Windows system tray. 🎛️
 - **GUI overlay**: Display the current song in Big Picture Mode's bottom bar. ℹ️
 - **Customizable settings**: Configure settings like music folder, volume, fade, and crossfade. ⚙️
@@ -26,11 +29,15 @@ A small utility to add background music to Steam Big Picture Mode menus.
 
 ## Installation
 
+> [!IMPORTANT]
+> Big Picture BGM currently only supports **Windows**.
+
 1. Download the latest release from the [releases page](https://github.com/nicholasbrantley/Big-Picture-BGM/releases).
-2. Drop your music files into the music folder.
-3. Launch `BigPictureBGM.exe` and Steam in Big Picture Mode.
-4. Enjoy your background music in Steam Big Picture Mode! 
-5. (Optional) Set Big Picture BGM to run at startup.
+2. Drop your music files into the `music/` folder.
+3. *(Optional)* Install the font [Motiva Sans Bold](https://font.download/font/motiva-sans) so the overlay matches Steam's interface.
+4. Launch `BigPictureBGM.exe` and Steam in Big Picture Mode.
+5. Enjoy your background music in Steam Big Picture Mode! 
+6. *(Optional)* Set Big Picture BGM to run at startup.
 
 ## Settings
 
