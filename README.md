@@ -4,7 +4,7 @@
 
 # Big Picture BGM
 
-  ![GitHub Issues](https://img.shields.io/github/issues-closed/nicholasbrantley/big-picture-bgm)  ![GitHub Repo stars](https://img.shields.io/github/stars/nicholasbrantley/big-picture-bgm?style=social) 
+![GitHub Release](https://img.shields.io/github/v/release/nicholasbrantley/big-picture-bgm) ![GitHub Issues](https://img.shields.io/github/issues/nicholasbrantley/big-picture-bgm) ![GitHub Issues](https://img.shields.io/github/issues-closed/nicholasbrantley/big-picture-bgm) ![GitHub License](https://img.shields.io/github/license/nicholasbrantley/big-picture-bgm) ![GitHub Repo stars](https://img.shields.io/github/stars/nicholasbrantley/big-picture-bgm?style=social) 
 
 
 A small utility to add background music to Steam Big Picture Mode menus.
